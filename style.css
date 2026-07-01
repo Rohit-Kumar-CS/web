@@ -581,7 +581,6 @@ main .container .right {
     border-radius: var(--card-border-radius);
 }
 
-
 .customize-theme .choose-size {
     background: var(--color-secondary);
     height: 0.3rem;
